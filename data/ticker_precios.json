@@ -1,7 +1,7 @@
 {
   "fecha_datos": "2026-11-28",
-  "es_hoy": true,
-  "generado": "2026-11-28T10:24:53-05:00",
+  "es_hoy": false,
+  "generado": "2026-11-30T01:02:32-05:00",
   "fuente": "MIDAGRI - SISAP",
   "estado": "completo",
   "items": [
@@ -48,9 +48,9 @@
       "icono": "huevo",
       "unidad": "kg",
       "precio": 5.0,
-      "precio_anterior": 5.05,
-      "variacion_pct": -1.0,
-      "fecha": "2026-11-27",
+      "precio_anterior": 5.0,
+      "variacion_pct": 0.0,
+      "fecha": "2026-11-28",
       "desactualizado": false
     },
     {
