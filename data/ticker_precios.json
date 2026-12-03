@@ -1,7 +1,7 @@
 {
-  "fecha_datos": "2026-12-02",
-  "es_hoy": false,
-  "generado": "2026-12-03T00:23:44-05:00",
+  "fecha_datos": "2026-12-03",
+  "es_hoy": true,
+  "generado": "2026-12-03T12:00:15-05:00",
   "fuente": "MIDAGRI - SISAP",
   "estado": "completo",
   "items": [
@@ -14,7 +14,7 @@
       "precio": 1.08,
       "precio_anterior": 1.08,
       "variacion_pct": 0.0,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -23,10 +23,10 @@
       "detalle": "",
       "icono": "cebolla",
       "unidad": "kg",
-      "precio": 2.93,
-      "precio_anterior": 2.7,
-      "variacion_pct": 8.5,
-      "fecha": "2026-12-02",
+      "precio": 2.95,
+      "precio_anterior": 2.93,
+      "variacion_pct": 0.7,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -35,10 +35,10 @@
       "detalle": "",
       "icono": "choclo",
       "unidad": "kg",
-      "precio": 5.65,
+      "precio": 5.6,
       "precio_anterior": 5.65,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-02",
+      "variacion_pct": -0.9,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -47,10 +47,10 @@
       "detalle": "",
       "icono": "huevo",
       "unidad": "kg",
-      "precio": 4.9,
-      "precio_anterior": 4.95,
+      "precio": 4.85,
+      "precio_anterior": 4.9,
       "variacion_pct": -1.0,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -59,10 +59,10 @@
       "detalle": "",
       "icono": "kion",
       "unidad": "kg",
-      "precio": 4.08,
+      "precio": 4.13,
       "precio_anterior": 4.08,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-02",
+      "variacion_pct": 1.2,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -71,10 +71,10 @@
       "detalle": "",
       "icono": "limon",
       "unidad": "kg",
-      "precio": 2.07,
+      "precio": 2.17,
       "precio_anterior": 2.07,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-02",
+      "variacion_pct": 4.8,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -83,10 +83,10 @@
       "detalle": "",
       "icono": "palta",
       "unidad": "kg",
-      "precio": 7.23,
-      "precio_anterior": 7.4,
-      "variacion_pct": -2.3,
-      "fecha": "2026-12-02",
+      "precio": 7.13,
+      "precio_anterior": 7.23,
+      "variacion_pct": -1.4,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -95,10 +95,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 4.1,
-      "precio_anterior": 3.95,
-      "variacion_pct": 3.8,
-      "fecha": "2026-12-02",
+      "precio": 4.2,
+      "precio_anterior": 4.1,
+      "variacion_pct": 2.4,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -107,10 +107,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 2.65,
-      "precio_anterior": 2.43,
-      "variacion_pct": 9.1,
-      "fecha": "2026-12-02",
+      "precio": 2.88,
+      "precio_anterior": 2.65,
+      "variacion_pct": 8.7,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -119,10 +119,10 @@
       "detalle": "",
       "icono": "platano",
       "unidad": "kg",
-      "precio": 2.89,
+      "precio": 2.88,
       "precio_anterior": 2.89,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-02",
+      "variacion_pct": -0.3,
+      "fecha": "2026-12-03",
       "desactualizado": false
     },
     {
@@ -143,10 +143,10 @@
       "detalle": "",
       "icono": "yuca",
       "unidad": "kg",
-      "precio": 1.78,
-      "precio_anterior": 1.7,
-      "variacion_pct": 4.7,
-      "fecha": "2026-12-02",
+      "precio": 1.88,
+      "precio_anterior": 1.78,
+      "variacion_pct": 5.6,
+      "fecha": "2026-12-03",
       "desactualizado": false
     }
   ]
