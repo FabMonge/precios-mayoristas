@@ -1,9 +1,9 @@
 {
-  "fecha_datos": "2026-12-05",
-  "es_hoy": false,
-  "generado": "2026-12-06T12:00:15-05:00",
+  "fecha_datos": "2026-12-07",
+  "es_hoy": true,
+  "generado": "2026-12-07T09:00:17-05:00",
   "fuente": "MIDAGRI - SISAP",
-  "estado": "completo",
+  "estado": "parcial",
   "items": [
     {
       "id": "camote-amarillo",
@@ -11,10 +11,10 @@
       "detalle": "",
       "icono": "camote",
       "unidad": "kg",
-      "precio": 0.95,
-      "precio_anterior": 0.98,
-      "variacion_pct": -3.1,
-      "fecha": "2026-12-05",
+      "precio": 1.05,
+      "precio_anterior": 0.95,
+      "variacion_pct": 10.5,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -23,10 +23,10 @@
       "detalle": "",
       "icono": "cebolla",
       "unidad": "kg",
-      "precio": 3.0,
-      "precio_anterior": 2.95,
-      "variacion_pct": 1.7,
-      "fecha": "2026-12-05",
+      "precio": 3.13,
+      "precio_anterior": 3.0,
+      "variacion_pct": 4.3,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -35,10 +35,10 @@
       "detalle": "",
       "icono": "choclo",
       "unidad": "kg",
-      "precio": 4.7,
+      "precio": 5.18,
       "precio_anterior": 4.7,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-05",
+      "variacion_pct": 10.2,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -51,7 +51,7 @@
       "precio_anterior": 4.85,
       "variacion_pct": 0.0,
       "fecha": "2026-12-04",
-      "desactualizado": false
+      "desactualizado": true
     },
     {
       "id": "kion",
@@ -59,10 +59,10 @@
       "detalle": "",
       "icono": "kion",
       "unidad": "kg",
-      "precio": 4.13,
+      "precio": 4.05,
       "precio_anterior": 4.13,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-05",
+      "variacion_pct": -1.9,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -71,10 +71,10 @@
       "detalle": "",
       "icono": "limon",
       "unidad": "kg",
-      "precio": 2.45,
-      "precio_anterior": 2.34,
-      "variacion_pct": 4.7,
-      "fecha": "2026-12-05",
+      "precio": 2.23,
+      "precio_anterior": 2.45,
+      "variacion_pct": -9.0,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -83,10 +83,10 @@
       "detalle": "",
       "icono": "palta",
       "unidad": "kg",
-      "precio": 7.05,
+      "precio": 6.83,
       "precio_anterior": 7.05,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-05",
+      "variacion_pct": -3.1,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -95,10 +95,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 5.15,
-      "precio_anterior": 5.25,
-      "variacion_pct": -1.9,
-      "fecha": "2026-12-05",
+      "precio": 5.38,
+      "precio_anterior": 5.15,
+      "variacion_pct": 4.5,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -107,10 +107,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 3.53,
-      "precio_anterior": 3.58,
-      "variacion_pct": -1.4,
-      "fecha": "2026-12-05",
+      "precio": 3.63,
+      "precio_anterior": 3.53,
+      "variacion_pct": 2.8,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -119,10 +119,10 @@
       "detalle": "",
       "icono": "platano",
       "unidad": "kg",
-      "precio": 2.78,
-      "precio_anterior": 2.83,
-      "variacion_pct": -1.8,
-      "fecha": "2026-12-05",
+      "precio": 2.79,
+      "precio_anterior": 2.78,
+      "variacion_pct": 0.4,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
@@ -143,10 +143,10 @@
       "detalle": "",
       "icono": "yuca",
       "unidad": "kg",
-      "precio": 1.7,
-      "precio_anterior": 1.73,
-      "variacion_pct": -1.7,
-      "fecha": "2026-12-05",
+      "precio": 1.73,
+      "precio_anterior": 1.7,
+      "variacion_pct": 1.8,
+      "fecha": "2026-12-07",
       "desactualizado": false
     }
   ]
