@@ -1,9 +1,9 @@
 {
   "fecha_datos": "2026-12-07",
   "es_hoy": true,
-  "generado": "2026-12-07T09:00:17-05:00",
+  "generado": "2026-12-07T12:44:26-05:00",
   "fuente": "MIDAGRI - SISAP",
-  "estado": "parcial",
+  "estado": "completo",
   "items": [
     {
       "id": "camote-amarillo",
@@ -50,8 +50,8 @@
       "precio": 4.85,
       "precio_anterior": 4.85,
       "variacion_pct": 0.0,
-      "fecha": "2026-12-04",
-      "desactualizado": true
+      "fecha": "2026-12-07",
+      "desactualizado": false
     },
     {
       "id": "kion",
