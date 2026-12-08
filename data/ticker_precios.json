@@ -1,7 +1,7 @@
 {
   "fecha_datos": "2026-12-07",
   "es_hoy": true,
-  "generado": "2026-12-07T12:44:26-05:00",
+  "generado": "2026-12-07T23:08:52-05:00",
   "fuente": "MIDAGRI - SISAP",
   "estado": "completo",
   "items": [
@@ -131,10 +131,10 @@
       "detalle": "",
       "icono": "pollo",
       "unidad": "kg",
-      "precio": 11.2,
-      "precio_anterior": 11.19,
-      "variacion_pct": 0.1,
-      "fecha": "2026-12-04",
+      "precio": 11.25,
+      "precio_anterior": 11.2,
+      "variacion_pct": 0.4,
+      "fecha": "2026-12-07",
       "desactualizado": false
     },
     {
