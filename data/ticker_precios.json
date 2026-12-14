@@ -1,9 +1,9 @@
 {
   "fecha_datos": "2026-12-14",
   "es_hoy": true,
-  "generado": "2026-12-14T10:05:51-05:00",
+  "generado": "2026-12-14T12:00:14-05:00",
   "fuente": "MIDAGRI - SISAP",
-  "estado": "parcial",
+  "estado": "completo",
   "items": [
     {
       "id": "camote-amarillo",
@@ -48,10 +48,10 @@
       "icono": "huevo",
       "unidad": "kg",
       "precio": 4.7,
-      "precio_anterior": 4.73,
-      "variacion_pct": -0.6,
-      "fecha": "2026-12-11",
-      "desactualizado": true
+      "precio_anterior": 4.7,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-12",
+      "desactualizado": false
     },
     {
       "id": "kion",
