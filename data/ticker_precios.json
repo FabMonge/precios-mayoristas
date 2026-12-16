@@ -1,7 +1,7 @@
 {
   "fecha_datos": "2026-12-15",
-  "es_hoy": true,
-  "generado": "2026-12-15T17:05:18-05:00",
+  "es_hoy": false,
+  "generado": "2026-12-16T09:00:17-05:00",
   "fuente": "MIDAGRI - SISAP",
   "estado": "completo",
   "items": [
