@@ -1,7 +1,7 @@
 {
-  "fecha_datos": "2026-12-21",
+  "fecha_datos": "2026-12-22",
   "es_hoy": true,
-  "generado": "2026-12-21T15:00:14-05:00",
+  "generado": "2026-12-22T19:00:14-05:00",
   "fuente": "MIDAGRI - SISAP",
   "estado": "completo",
   "items": [
@@ -12,9 +12,9 @@
       "icono": "camote",
       "unidad": "kg",
       "precio": 1.15,
-      "precio_anterior": 1.08,
-      "variacion_pct": 6.5,
-      "fecha": "2026-12-21",
+      "precio_anterior": 1.15,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -23,10 +23,10 @@
       "detalle": "",
       "icono": "cebolla",
       "unidad": "kg",
-      "precio": 3.48,
-      "precio_anterior": 3.43,
-      "variacion_pct": 1.5,
-      "fecha": "2026-12-21",
+      "precio": 3.43,
+      "precio_anterior": 3.48,
+      "variacion_pct": -1.4,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -35,10 +35,10 @@
       "detalle": "",
       "icono": "choclo",
       "unidad": "kg",
-      "precio": 3.93,
-      "precio_anterior": 3.63,
-      "variacion_pct": 8.3,
-      "fecha": "2026-12-21",
+      "precio": 3.99,
+      "precio_anterior": 3.93,
+      "variacion_pct": 1.5,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -48,9 +48,9 @@
       "icono": "huevo",
       "unidad": "kg",
       "precio": 4.65,
-      "precio_anterior": 4.7,
-      "variacion_pct": -1.1,
-      "fecha": "2026-12-21",
+      "precio_anterior": 4.65,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -59,10 +59,10 @@
       "detalle": "",
       "icono": "kion",
       "unidad": "kg",
-      "precio": 3.93,
+      "precio": 3.95,
       "precio_anterior": 3.93,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-21",
+      "variacion_pct": 0.5,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -71,10 +71,10 @@
       "detalle": "",
       "icono": "limon",
       "unidad": "kg",
-      "precio": 2.07,
-      "precio_anterior": 2.01,
-      "variacion_pct": 3.0,
-      "fecha": "2026-12-21",
+      "precio": 2.01,
+      "precio_anterior": 2.07,
+      "variacion_pct": -2.9,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -84,9 +84,9 @@
       "icono": "palta",
       "unidad": "kg",
       "precio": 5.8,
-      "precio_anterior": 5.83,
-      "variacion_pct": -0.5,
-      "fecha": "2026-12-21",
+      "precio_anterior": 5.8,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -95,10 +95,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 4.95,
-      "precio_anterior": 4.38,
-      "variacion_pct": 13.0,
-      "fecha": "2026-12-21",
+      "precio": 5.1,
+      "precio_anterior": 4.95,
+      "variacion_pct": 3.0,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -107,10 +107,10 @@
       "detalle": "",
       "icono": "papa",
       "unidad": "kg",
-      "precio": 3.78,
-      "precio_anterior": 2.68,
-      "variacion_pct": 41.0,
-      "fecha": "2026-12-21",
+      "precio": 4.43,
+      "precio_anterior": 3.78,
+      "variacion_pct": 17.2,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -119,10 +119,10 @@
       "detalle": "",
       "icono": "platano",
       "unidad": "kg",
-      "precio": 2.78,
+      "precio": 2.75,
       "precio_anterior": 2.78,
-      "variacion_pct": 0.0,
-      "fecha": "2026-12-21",
+      "variacion_pct": -1.1,
+      "fecha": "2026-12-22",
       "desactualizado": false
     },
     {
@@ -131,10 +131,10 @@
       "detalle": "",
       "icono": "pollo",
       "unidad": "kg",
-      "precio": 11.61,
-      "precio_anterior": 11.53,
-      "variacion_pct": 0.7,
-      "fecha": "2026-12-18",
+      "precio": 11.6,
+      "precio_anterior": 11.61,
+      "variacion_pct": -0.1,
+      "fecha": "2026-12-21",
       "desactualizado": false
     },
     {
@@ -143,10 +143,10 @@
       "detalle": "",
       "icono": "yuca",
       "unidad": "kg",
-      "precio": 1.68,
-      "precio_anterior": 1.65,
-      "variacion_pct": 1.8,
-      "fecha": "2026-12-21",
+      "precio": 1.65,
+      "precio_anterior": 1.68,
+      "variacion_pct": -1.8,
+      "fecha": "2026-12-22",
       "desactualizado": false
     }
   ]
