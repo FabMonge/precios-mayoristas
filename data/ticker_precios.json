@@ -1,9 +1,9 @@
 {
-  "fecha_datos": "2026-12-26",
-  "es_hoy": false,
-  "generado": "2026-12-27T17:33:52-05:00",
+  "fecha_datos": "2026-12-27",
+  "es_hoy": true,
+  "generado": "2026-12-27T19:00:17-05:00",
   "fuente": "MIDAGRI - SISAP",
-  "estado": "completo",
+  "estado": "parcial",
   "items": [
     {
       "id": "camote-amarillo",
@@ -12,9 +12,9 @@
       "icono": "camote",
       "unidad": "kg",
       "precio": 1.35,
-      "precio_anterior": 1.33,
-      "variacion_pct": 1.5,
-      "fecha": "2026-12-26",
+      "precio_anterior": 1.35,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -24,9 +24,9 @@
       "icono": "cebolla",
       "unidad": "kg",
       "precio": 2.7,
-      "precio_anterior": 2.68,
-      "variacion_pct": 0.7,
-      "fecha": "2026-12-26",
+      "precio_anterior": 2.7,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -36,9 +36,9 @@
       "icono": "choclo",
       "unidad": "kg",
       "precio": 2.8,
-      "precio_anterior": 2.74,
-      "variacion_pct": 2.2,
-      "fecha": "2026-12-26",
+      "precio_anterior": 2.8,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -51,7 +51,7 @@
       "precio_anterior": 4.65,
       "variacion_pct": 0.0,
       "fecha": "2026-12-24",
-      "desactualizado": false
+      "desactualizado": true
     },
     {
       "id": "kion",
@@ -72,9 +72,9 @@
       "icono": "limon",
       "unidad": "kg",
       "precio": 2.01,
-      "precio_anterior": 1.9,
-      "variacion_pct": 5.8,
-      "fecha": "2026-12-26",
+      "precio_anterior": 2.01,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -84,9 +84,9 @@
       "icono": "palta",
       "unidad": "kg",
       "precio": 5.5,
-      "precio_anterior": 5.53,
-      "variacion_pct": -0.5,
-      "fecha": "2026-12-26",
+      "precio_anterior": 5.5,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -96,9 +96,9 @@
       "icono": "papa",
       "unidad": "kg",
       "precio": 4.95,
-      "precio_anterior": 4.7,
-      "variacion_pct": 5.3,
-      "fecha": "2026-12-26",
+      "precio_anterior": 4.95,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -108,9 +108,9 @@
       "icono": "papa",
       "unidad": "kg",
       "precio": 3.73,
-      "precio_anterior": 4.1,
-      "variacion_pct": -9.0,
-      "fecha": "2026-12-26",
+      "precio_anterior": 3.73,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -120,9 +120,9 @@
       "icono": "platano",
       "unidad": "kg",
       "precio": 2.78,
-      "precio_anterior": 2.74,
-      "variacion_pct": 1.5,
-      "fecha": "2026-12-26",
+      "precio_anterior": 2.78,
+      "variacion_pct": 0.0,
+      "fecha": "2026-12-27",
       "desactualizado": false
     },
     {
@@ -146,7 +146,7 @@
       "precio": 1.73,
       "precio_anterior": 1.73,
       "variacion_pct": 0.0,
-      "fecha": "2026-12-26",
+      "fecha": "2026-12-27",
       "desactualizado": false
     }
   ]
